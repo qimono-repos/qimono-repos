@@ -5,7 +5,7 @@
 - __My Stack-Evolution theory , influenced by [Uncle Bob](https://twitter.com/unclebobmartin) __ Dotnet MAUI >> JavaScript MERN (R= React Native) >> Datomic/Clojure/ClojureDart 
 - 🌱 __I’m currently focused on the Functional Mindset__ NixOs/GUIX  Clojure|Dart 
 - 📲 __I’m looking to collaborate on FOSS and to work Full-Time on a functional LISP mobile-first Stack__
-- 📫 __reach me at__ alberto.gruning.zen@gmail.com /  [X](https://twitter.com/gruningzen) wwww.linkedin.com/in/alberto-gruning-zen...
+- 📫 __reach me at__ qimon76live@outlook.com /  [X](https://twitter.com/gruningzen) wwww.linkedin.com/in/alberto-gruning-zen...
 
 ... by the way my REPLs workflows use Calva (VsCode), Conjure (NeoVim), and Emacs  
 
@@ -24,6 +24,6 @@
 <img alt="NET7" src="https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white" />
 <br>
 <div class="badge-base LI-profile-badge" data-locale="en_US" data-size="medium" data-theme="dark" data-type="VERTICAL" data-vanity="alberto-gruning-zen" data-version="v1">
-  <a class="badge-base__link LI-simple-link" href="https://ar.linkedin.com/in/albert-gruning-zen?trk=profile-badge">Albert Gruning</a>
+  <a class="badge-base__link LI-simple-link" href="https://ar.linkedin.com/in/albert-running?trk=profile-badge">Albert Gruning</a>
 </div>
 
