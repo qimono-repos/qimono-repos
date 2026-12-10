@@ -5,7 +5,7 @@
 - __My Stack-Evolution theory , influenced by [Uncle Bob](https://twitter.com/unclebobmartin) __ Dotnet MAUI >> JavaScript MERN (R= React Native) >> Datomic/Clojure/ClojureDart 
 - 🌱 __I’m currently focused on the Functional Mindset__ NixOs/GUIX  Clojure|Dart 
 - 📲 __I’m looking to collaborate on FOSS and to work Full-Time on a functional LISP mobile-first Stack__
-- 📫 __reach me at__ qimon76live@outlook.com /  [X](https://twitter.com/gruningzen) wwww.linkedin.com/in/alberto-gruning-zen...
+- 📫 __reach me at__ qimono76live@outlook.com /  [X](https://twitter.com/gruningzen) wwww.linkedin.com/in/alberto-gruning-zen...
 
 ... by the way my REPLs workflows use Calva (VsCode), Conjure (NeoVim), and Emacs  
 
